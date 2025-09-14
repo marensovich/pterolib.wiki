@@ -70,6 +70,9 @@ The **Client API** allows users to perform actions on servers **they have access
 The **Application API** provides **administrative access** to manage the entire Pterodactyl Panel. These endpoints require administrative privileges and are designed for panel automation, integration with external systems, and comprehensive server management.
 
 ## How to get a key for ClientAPI
+<details> 
+<summary> Click to see instructions </summary>
+
 Open your panel site
 ![img.png](FAQ/ClientAPI/open_your_panel.png)
 
@@ -86,5 +89,7 @@ Fill out the required form and click "CREATE"
 
 > [!CAUTION]
 > When creating a key, write it down immediately. It will be impossible to view the full key again.
+</details>
+
 ## How to get a key for ApplicationAPI
 > In development, stay tuned for updates
