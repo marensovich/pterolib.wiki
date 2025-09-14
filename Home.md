@@ -84,12 +84,13 @@ Select the "API Credentials" tab
 
 Fill out the required form and click "CREATE"
 ![img_3.png](FAQ/ClientAPI/fill_form.png)
+</details>
 > [!NOTE]
 > The number of characters in the description must be more than 4
 
 > [!CAUTION]
 > When creating a key, write it down immediately. It will be impossible to view the full key again.
-</details>
+
 
 ## How to get a key for ApplicationAPI
 > In development, stay tuned for updates
