@@ -22,6 +22,10 @@ dependencies {
     <version>1.0.0</version>
 </dependency>
 ```
+> [!NOTE]
+> Don't forget to change the library version to the latest available one. 
+> [List of versions](https://github.com/marensovich/pterolib/releases)
+
 - ## Creating your first class with Pterolib
 - - ### Using ClientAPI
 ```java
@@ -59,13 +63,20 @@ public class Main {
 
 # FAQ
 ## What is the difference between ClientAPI and ApplicationAPI
+The **Client API** allows users to perform actions on servers **they have access to**. This includes server management, file operations, database management, and more.
+
+The **Application API** provides **administrative access** to manage the entire Pterodactyl Panel. These endpoints require administrative privileges and are designed for panel automation, integration with external systems, and comprehensive server management.
+
 ## How to get a key for ClientAPI
 Open your panel site
 ![img.png](FAQ/ClientAPI/open_your_panel.png)
+
 Click on your account icon
 ![img_1.png](FAQ/ClientAPI/Click_on_your_account.png)
+
 Select the "API Credentials" tab
 ![img_2.png](FAQ/ClientAPI/Select_the_API_Credentials.png)
+
 Fill out the required form and click "CREATE"
 ![img_3.png](FAQ/ClientAPI/fill_form.png)
 > [!NOTE]
