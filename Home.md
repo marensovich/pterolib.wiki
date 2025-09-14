@@ -48,10 +48,12 @@ public class Main {
     }
 }
 ```
-> [!TIP]
-> PANEL_TOKEN you should get in your panel. <br> [More](https://github.com/marensovich/pterolib/wiki#how-to-get-a-key-for-clientapi)
 - - ### Using ApplicationAPI
-> In development, stay tuned for updates
+- - - > In development, stay tuned for updates
+
+> [!TIP]
+> PANEL_CLIENT_API you should get in your panel. <br> [More](https://github.com/marensovich/pterolib/wiki#how-to-get-a-key-for-clientapi)
+
 
 
 > [!TIP]
@@ -64,12 +66,12 @@ public class Main {
 
 
 # FAQ
-## What is the difference between ClientAPI and ApplicationAPI
+- ## What is the difference between ClientAPI and ApplicationAPI
 The **Client API** allows users to perform actions on servers **they have access to**. This includes server management, file operations, database management, and more.
 
 The **Application API** provides **administrative access** to manage the entire Pterodactyl Panel. These endpoints require administrative privileges and are designed for panel automation, integration with external systems, and comprehensive server management.
 
-## How to get a key for ClientAPI
+- ## How to get a key for ClientAPI
 <details> 
 <summary> Click to see instructions </summary>
 
@@ -84,6 +86,7 @@ Select the "API Credentials" tab
 
 Fill out the required form and click "CREATE"
 ![img_3.png](FAQ/ClientAPI/fill_form.png)
+</details>
 
 > [!NOTE]
 > The number of characters in the description must be more than 4
@@ -91,7 +94,6 @@ Fill out the required form and click "CREATE"
 > [!CAUTION]
 > When creating a key, write it down immediately. It will be impossible to view the full key again.
 
-</details>
 
-## How to get a key for ApplicationAPI
-> In development, stay tuned for updates
+- ## How to get a key for ApplicationAPI
+- - > In development, stay tuned for updates
