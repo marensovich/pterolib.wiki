@@ -48,14 +48,13 @@ public class Main {
     }
 }
 ```
-- - ### Using ApplicationAPI
-- - - > In development, stay tuned for updates
-
 > [!TIP]
 > PANEL_CLIENT_API you should get in your panel. <br> [More](https://github.com/marensovich/pterolib/wiki#how-to-get-a-key-for-clientapi)
 
+- - ### Using ApplicationAPI
+- - - > In development, stay tuned for updates
 
-
+      
 > [!TIP]
 > You can use ClientAPI and ApplicationAPI modules in the same project.
 
