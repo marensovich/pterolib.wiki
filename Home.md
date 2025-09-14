@@ -23,8 +23,10 @@ dependencies {
 </dependency>
 ```
 > [!NOTE]
-> Don't forget to change the library version to the latest available one. 
-> [List of versions](https://github.com/marensovich/pterolib/releases)
+> Don't forget to change the library version to the latest available one. <br>[List of versions](https://github.com/marensovich/pterolib/releases) 
+
+
+
 
 - ## Creating your first class with Pterolib
 - - ### Using ClientAPI
@@ -47,7 +49,7 @@ public class Main {
 }
 ```
 > [!TIP]
-> PANEL_TOKEN you should get in your panel. [More](https://github.com/marensovich/pterolib/wiki#how-to-get-a-key-for-clientapi)
+> PANEL_TOKEN you should get in your panel. <br> [More](https://github.com/marensovich/pterolib/wiki#how-to-get-a-key-for-clientapi)
 - - ### Using ApplicationAPI
 > In development, stay tuned for updates
 
